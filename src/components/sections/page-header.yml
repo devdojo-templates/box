@@ -1,0 +1,18 @@
+# The visual editor's contract for sections/page-header.html — the
+# reusable interior-page opener. Each page passes its own copy per instance.
+title: Page header
+description: The interior-page opener — red stamp, eyebrow, condensed headline, and optional context line
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "Page"
+    heading:
+        type: text
+        label: Heading
+        default: "Page heading"
+    body:
+        type: textarea
+        label: Supporting copy
+        description: Leave empty to hide.
+        default: ""

@@ -1,0 +1,33 @@
+<Props
+    labelOne="Written from"
+    valueOne="Portland, Oregon"
+    labelTwo="Typeset in"
+    valueTwo="Oswald & Archivo"
+    labelThree="Say hello"
+    valueThree="hello@box.press"
+/>
+<!--
+    The colophon: three specification cells, ruled like the back page of a
+    printed journal — where it's written, what it's set in, how to reach the
+    writer.
+-->
+<section id="colophon" class="border-b border-line">
+    <dl class="grid sm:grid-cols-3">
+
+        <div class="border-b border-line p-6 sm:border-r sm:border-b-0 sm:p-10" data-reveal>
+            <dt class="font-mono text-[10px] font-medium tracking-[0.3em] text-muted uppercase">{labelOne}</dt>
+            <dd class="mt-3 font-display text-xl font-semibold tracking-[0.02em] uppercase sm:text-2xl">{valueOne}</dd>
+        </div>
+
+        <div class="reveal-1 border-b border-line p-6 sm:border-r sm:border-b-0 sm:p-10" data-reveal>
+            <dt class="font-mono text-[10px] font-medium tracking-[0.3em] text-muted uppercase">{labelTwo}</dt>
+            <dd class="mt-3 font-display text-xl font-semibold tracking-[0.02em] uppercase sm:text-2xl">{valueTwo}</dd>
+        </div>
+
+        <div class="reveal-2 p-6 sm:p-10" data-reveal>
+            <dt class="font-mono text-[10px] font-medium tracking-[0.3em] text-muted uppercase">{labelThree}</dt>
+            <dd class="mt-3 font-display text-xl font-semibold tracking-[0.02em] uppercase sm:text-2xl">{valueThree}</dd>
+        </div>
+
+    </dl>
+</section>

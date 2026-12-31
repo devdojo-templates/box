@@ -1,0 +1,58 @@
+<Props
+    eyebrow="The Archive"
+    heading="Every essay so far"
+    items
+/>
+<!--
+    The posts grid: every essay from src/data/collections/posts.json in
+    a hairline grid, three across on wide screens. Hovering a card inverts it
+    to black — the template's signature move. Leave the heading empty to drop
+    the header rule (on pages that already open with a page header).
+-->
+<section id="posts" class="border-b border-line">
+
+    <If heading>
+        <div class="border-b border-line px-6 py-10 sm:px-10 sm:py-14">
+            <p class="flex items-center gap-3 font-mono text-[11px] font-medium tracking-[0.3em] text-muted uppercase" data-reveal>
+                <span class="size-2 shrink-0 bg-accent" aria-hidden="true"></span>
+                {eyebrow}
+            </p>
+            <h2 class="reveal-1 mt-4 font-display text-3xl leading-[0.98] font-semibold text-balance uppercase sm:text-5xl" data-reveal>{heading}</h2>
+        </div>
+    </If>
+
+    <!--
+        The 1px trick: every cell draws its right and bottom border, the grid
+        pulls itself one pixel past the frame, and the overflow clip swallows
+        the doubled edges — a perfect hairline lattice.
+    -->
+    <div class="overflow-hidden">
+        <div class="-mr-px -mb-px grid sm:grid-cols-2 lg:grid-cols-3">
+            <Foreach items="item">
+                <a href="{item.href}" class="group flex flex-col border-r border-b border-line bg-canvas hover:bg-ink hover:text-canvas" data-reveal>
+                    <!-- The archive prints in newsprint gray — hovering a card develops the photograph -->
+                    <div class="overflow-hidden border-b border-line">
+                        <img src="{item.image}" alt="{item.imageAlt}" class="aspect-[3/2] w-full object-cover grayscale transition-[transform,filter] duration-700 group-hover:scale-[1.03] group-hover:grayscale-0" loading="lazy">
+                    </div>
+                    <div class="flex flex-1 flex-col p-6">
+                        <p class="font-mono text-[10px] tracking-[0.25em] text-muted uppercase group-hover:text-canvas/60">
+                            <span class="text-accent">N°{item.number}</span> · {item.category}
+                        </p>
+                        <h3 class="mt-3 font-display text-xl leading-[1.05] font-semibold text-balance uppercase sm:text-2xl">{item.title}</h3>
+                        <p class="mt-3 text-base/7 text-pretty text-muted group-hover:text-canvas/70 sm:text-sm/6">{item.excerpt}</p>
+                        <p class="mt-auto flex items-center justify-between pt-6 font-mono text-[10px] tracking-[0.25em] text-muted uppercase group-hover:text-canvas/60">
+                            {item.date}
+                            <span class="flex items-center gap-1.5 text-ink group-hover:text-accent">
+                                Read
+                                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" class="size-3.5 stroke-current transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true">
+                                    <path stroke-linecap="square" d="M14 5l7 7-7 7M20.5 12H3"/>
+                                </svg>
+                            </span>
+                        </p>
+                    </div>
+                </a>
+            </Foreach>
+        </div>
+    </div>
+
+</section>

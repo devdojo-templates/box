@@ -1,0 +1,36 @@
+# Field labels for the essay layout's chrome. Each essay page passes these as
+# attributes on its x-layouts.post tag; the body itself is authored markup.
+title: Essay layout
+description: The shared chrome around an essay — back link, issue stamp, condensed title, deck, and cover
+fields:
+    title:
+        type: text
+        label: Title
+        default: ""
+    description:
+        type: textarea
+        label: Deck
+        description: Shown under the title and used as the meta description.
+        default: ""
+    category:
+        type: text
+        label: Category
+        default: "Essay"
+    date:
+        type: text
+        label: Date
+        default: ""
+    number:
+        type: text
+        label: Issue number
+        description: The essay’s number in the journal, e.g. 04. Leave empty to hide.
+        default: ""
+    image:
+        type: image
+        label: Cover photograph
+        description: Leave empty to publish without a cover.
+        default: ""
+    imageAlt:
+        type: text
+        label: Cover alt text
+        default: ""

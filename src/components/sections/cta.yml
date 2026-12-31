@@ -1,0 +1,21 @@
+# The visual editor's contract for sections/cta.html: each field maps
+# to a prop. Pages can override any of them per instance on the section tag.
+title: Call to action
+description: The inverted black band — big condensed statement and one block button
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: "Every essay, straight to your inbox."
+    body:
+        type: textarea
+        label: Supporting copy
+        default: "One email when something new is published. No digests, no algorithm, no noise — unsubscribe whenever you like."
+    buttonText:
+        type: text
+        label: Button text
+        default: "Subscribe"
+    buttonLink:
+        type: url
+        label: Button link
+        default: "/about"

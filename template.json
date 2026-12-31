@@ -1,0 +1,16 @@
+{
+    "name": "Box",
+    "dialect": "html",
+    "description": "A brutalist black-on-white journal — the whole page drawn as one hairline plate floating on the canvas, condensed uppercase display type, newsprint photos that develop on hover, and one signal-red accent.",
+    "icon": "📦",
+    "repo": "https://github.com/devdojo-templates/box",
+    "order": 11,
+    "category": "blog",
+    "theme": "light",
+    "accent": "#e30613",
+    "pages": [
+        "Home",
+        "Posts",
+        "About"
+    ]
+}

@@ -1,0 +1,14 @@
+# The visual editor's contract for sections/posts-grid.html. The cards
+# come from the posts collection; the header rule above them is editable.
+title: Posts grid
+description: Every essay in a hairline lattice — cards invert to black on hover. Cards come from the posts collection.
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "The Archive"
+    heading:
+        type: text
+        label: Heading
+        description: Leave empty to hide the header rule entirely.
+        default: "Every essay so far"

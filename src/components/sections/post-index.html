@@ -1,0 +1,27 @@
+<Props items />
+<!--
+    The index: every essay as one long ruled ledger, newest first. Rows come
+    from src/data/collections/posts.json and invert to black as the
+    cursor passes — like running a finger down a table of contents.
+-->
+<section id="index" class="border-b border-line">
+    <Foreach items="item">
+        <a href="{item.href}" class="group flex items-baseline gap-5 border-b border-line px-6 py-6 last:border-b-0 hover:bg-ink hover:text-canvas sm:gap-8 sm:px-10 sm:py-7" data-reveal>
+
+            <span class="shrink-0 font-mono text-xs tracking-[0.15em] text-accent tabular-nums">N°{item.number}</span>
+
+            <span class="min-w-0 flex-1">
+                <span class="block font-display text-2xl leading-[1.02] font-semibold text-balance uppercase sm:text-4xl">{item.title}</span>
+                <span class="mt-2 block font-mono text-[10px] tracking-[0.25em] text-muted uppercase group-hover:text-canvas/60 md:hidden">{item.category} · {item.date}</span>
+            </span>
+
+            <span class="hidden w-24 shrink-0 font-mono text-[10px] tracking-[0.25em] text-muted uppercase group-hover:text-canvas/60 md:block">{item.category}</span>
+            <span class="hidden w-28 shrink-0 font-mono text-[10px] tracking-[0.25em] text-muted uppercase group-hover:text-canvas/60 md:block">{item.date}</span>
+
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" class="size-5 shrink-0 translate-y-0.5 stroke-current transition-transform duration-200 group-hover:translate-x-1 group-hover:stroke-accent max-sm:hidden" aria-hidden="true">
+                <path stroke-linecap="square" d="M14 5l7 7-7 7M20.5 12H3"/>
+            </svg>
+
+        </a>
+    </Foreach>
+</section>

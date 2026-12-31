@@ -1,0 +1,36 @@
+<Props
+    image="/images/workspace.jpg"
+    imageAlt="The desk where Box gets written — a laptop, a notebook, and strong coffee"
+    caption="The desk. Fig. 01"
+    heading="One writer. One desk. One essay at a time."
+    bodyOne="Box started as a bet: that a journal with hard edges and no comment section could still feel personal. Everything here is written slowly, edited twice, and published only when it has earned its number."
+    bodyTwo="The rules are simple — black ink on white paper, one stamp of red, and no decoration the grid didn’t ask for. No trackers, no pop-ups, no infinite feed. Just essays about the craft of building things, the rituals around the work, and the analog objects that keep it honest."
+    name="Alex Winter"
+    role="Writing Box since 2023"
+/>
+<!--
+    The portrait split: the workspace photograph on one side, the writer's
+    statement on the other, divided by a single hairline. The signature block
+    sits pinned to the bottom like a printed colophon.
+-->
+<section id="about" class="border-b border-line">
+    <div class="grid lg:grid-cols-[1fr_1.2fr]">
+
+        <figure class="relative border-b border-line lg:border-r lg:border-b-0" data-reveal>
+            <img src="{image}" alt="{imageAlt}" class="aspect-[4/3] w-full object-cover lg:absolute lg:inset-0 lg:h-full lg:aspect-auto">
+            <figcaption class="absolute bottom-0 left-0 border-t border-r border-line bg-canvas px-4 py-2 font-mono text-[10px] tracking-[0.25em] text-muted uppercase">{caption}</figcaption>
+        </figure>
+
+        <div class="flex flex-col p-6 sm:p-10 lg:p-14">
+            <h2 class="max-w-[16ch] font-display text-3xl leading-[1.0] font-semibold text-balance uppercase sm:text-5xl" data-reveal>{heading}</h2>
+            <p class="reveal-1 mt-6 max-w-[58ch] text-base/7 text-pretty text-muted sm:mt-8" data-reveal>{bodyOne}</p>
+            <p class="reveal-2 mt-5 max-w-[58ch] text-base/7 text-pretty text-muted" data-reveal>{bodyTwo}</p>
+
+            <div class="reveal-2 mt-10 border-t border-rule pt-6 lg:mt-auto" data-reveal>
+                <p class="font-display text-xl font-semibold tracking-[0.04em] uppercase">{name}</p>
+                <p class="mt-1 font-mono text-[10px] tracking-[0.25em] text-muted uppercase">{role}</p>
+            </div>
+        </div>
+
+    </div>
+</section>

@@ -1,0 +1,19 @@
+<!--
+    The front page. It lives at pages/index.html, so it's served at "/".
+    The page is a list of sections: each tag pulls a component from
+    src/components/sections/ and fills its props with these
+    attributes. In Visual mode you can select, reorder, and edit them on the
+    canvas. The essays themselves come from
+    src/data/collections/posts.json.
+-->
+<LayoutsMain title="A journal of craft, code & quiet mornings" description="Box is a brutalist personal journal — essays on building software slowly, the rituals around the work, and the analog objects that keep it honest.">
+
+    <SectionsMasthead />
+
+    <SectionsFeatured :items="posts" />
+
+    <SectionsCta />
+
+    <SectionsPostsGrid :items="posts" />
+
+</LayoutsMain>

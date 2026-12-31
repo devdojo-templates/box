@@ -1,0 +1,23 @@
+title: Not found
+description: The 404 panel — a red stamp, the condensed headline, and a way back
+fields:
+    eyebrow:
+        type: text
+        label: Eyebrow
+        default: "404 — Not found"
+    heading:
+        type: text
+        label: Heading
+        default: "This page was never printed."
+    body:
+        type: textarea
+        label: Supporting copy
+        default: "Whatever was meant to sit at this address has been moved, renamed, or cut before press. The rest of the journal is still on the plate."
+    buttonText:
+        type: text
+        label: Button text
+        default: "Back to the front page"
+    buttonLink:
+        type: url
+        label: Button link
+        default: "/"

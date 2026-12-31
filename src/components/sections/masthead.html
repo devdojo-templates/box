@@ -1,0 +1,29 @@
+<Props
+    kicker="The Journal — Est. 2023"
+    heading="Craft, code & quiet mornings."
+    body="Box is a personal journal about building software slowly and well — essays on the craft, the rituals around it, and the analog objects that keep the work honest."
+    metaText="Six essays · Zero noise · Updated slowly"
+/>
+<!--
+    The masthead: the opening panel of the front page. A red stamp, a kicker
+    line, a headline set as big as the frame allows, then the deck and a meta
+    line facing each other across the baseline. Pure typography — the grid
+    does the decorating.
+-->
+<section id="masthead" class="border-b border-line">
+    <div class="px-6 pt-14 pb-10 sm:px-10 sm:pt-20 sm:pb-14">
+
+        <p class="flex items-center gap-3 font-mono text-[11px] font-medium tracking-[0.3em] text-muted uppercase" data-reveal>
+            <span class="size-2 shrink-0 bg-accent" aria-hidden="true"></span>
+            {kicker}
+        </p>
+
+        <h1 class="reveal-1 mt-6 max-w-[13ch] font-display text-[clamp(3.25rem,9vw,7.75rem)] leading-[0.95] font-semibold text-balance uppercase" data-reveal>{heading}</h1>
+
+        <div class="reveal-2 mt-10 flex flex-wrap items-end justify-between gap-x-12 gap-y-6 sm:mt-14" data-reveal>
+            <p class="max-w-[52ch] text-base/7 text-pretty text-muted sm:text-lg/8">{body}</p>
+            <p class="font-mono text-[11px] tracking-[0.25em] text-muted uppercase">{metaText}</p>
+        </div>
+
+    </div>
+</section>

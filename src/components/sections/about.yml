@@ -1,0 +1,38 @@
+# The visual editor's contract for sections/about.html: each field
+# maps to a prop. Field names are camelCase, matching the props they fill.
+title: About
+description: The portrait split — photograph on one side, the writer’s statement and signature on the other
+fields:
+    image:
+        type: image
+        label: Photograph
+        default: "/images/workspace.jpg"
+    imageAlt:
+        type: text
+        label: Photograph alt text
+        default: "The desk where Box gets written — a laptop, a notebook, and strong coffee"
+    caption:
+        type: text
+        label: Photo caption
+        description: The small stamped label on the photograph.
+        default: "The desk. Fig. 01"
+    heading:
+        type: text
+        label: Heading
+        default: "One writer. One desk. One essay at a time."
+    bodyOne:
+        type: textarea
+        label: First paragraph
+        default: "Box started as a bet: that a journal with hard edges and no comment section could still feel personal. Everything here is written slowly, edited twice, and published only when it has earned its number."
+    bodyTwo:
+        type: textarea
+        label: Second paragraph
+        default: "The rules are simple — black ink on white paper, one stamp of red, and no decoration the grid didn’t ask for. No trackers, no pop-ups, no infinite feed. Just essays about the craft of building things, the rituals around the work, and the analog objects that keep it honest."
+    name:
+        type: text
+        label: Signature name
+        default: "Alex Winter"
+    role:
+        type: text
+        label: Signature line
+        default: "Writing Box since 2023"

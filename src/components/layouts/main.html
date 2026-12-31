@@ -1,0 +1,47 @@
+<Props title="Home" description="" />
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{title} · Box</title>
+    <meta name="description" content="{description}">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+    <!-- Oswald for the condensed display voice, Archivo for reading, IBM Plex Mono for the stamps and labels. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Loads Tailwind and inlines src/css/site.css (theme tokens + motion system) -->
+    <Vite src="src/css/site.css" />
+
+    <!-- Flag JS support before first paint so scroll reveals never flash (see main.js) -->
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="/js/main.js" defer></script>
+</head>
+<body data-instant-navigation class="min-h-dvh bg-canvas p-4 font-sans text-ink antialiased sm:p-6">
+
+    <!--
+        The whole site is one printed plate: a hairline box floating on the
+        canvas, framed by white space on every side. The nav is the first row
+        inside the frame, and every section closes with its own bottom rule,
+        so the page reads as a stack of panels inside one drawn box.
+    -->
+    <div class="relative mx-auto flex min-h-[calc(100dvh-2rem)] w-full max-w-6xl flex-col border border-line bg-canvas sm:min-h-[calc(100dvh-3rem)]">
+
+        <!-- The site-wide nav. Edit it once in components/nav.html, it updates everywhere. -->
+        <Nav/>
+
+        <main class="relative flex-1">
+            <Slot />
+        </main>
+
+        <Footer/>
+
+    </div>
+
+</body>
+</html>

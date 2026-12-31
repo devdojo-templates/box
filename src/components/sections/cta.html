@@ -1,0 +1,30 @@
+<Props
+    heading="Every essay, straight to your inbox."
+    body="One email when something new is published. No digests, no algorithm, no noise — unsubscribe whenever you like."
+    buttonText="Subscribe"
+    buttonLink="/about"
+/>
+<!--
+    The band: the frame inverts to solid black for one loud panel. Big
+    condensed type on the left, a white block button on the right that
+    flashes the accent on hover.
+-->
+<section class="border-b border-line bg-ink text-canvas">
+    <div class="grid items-end gap-10 px-6 py-14 sm:px-10 sm:py-20 lg:grid-cols-[1.6fr_1fr]">
+
+        <div data-reveal>
+            <h2 class="max-w-[16ch] font-display text-4xl leading-[0.98] font-semibold text-balance uppercase sm:text-6xl">{heading}</h2>
+            <p class="mt-6 max-w-[46ch] text-base/7 text-pretty text-canvas/60">{body}</p>
+        </div>
+
+        <div class="reveal-1 lg:justify-self-end" data-reveal>
+            <a href="{buttonLink}" class="group inline-flex items-center gap-4 bg-canvas px-8 py-4 font-mono text-xs font-medium tracking-[0.25em] text-ink uppercase hover:bg-accent hover:text-canvas">
+                {buttonText}
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" class="size-4 stroke-current transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">
+                    <path stroke-linecap="square" d="M14 5l7 7-7 7M20.5 12H3"/>
+                </svg>
+            </a>
+        </div>
+
+    </div>
+</section>

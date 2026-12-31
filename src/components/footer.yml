@@ -1,0 +1,13 @@
+# The visual editor's contract for components/footer.html — surfaces
+# under the Layout tab. Field names are camelCase, matching the props.
+title: Footer
+description: The inverted closing panel — tagline, link columns, legal line, and the ghost wordmark
+fields:
+    tagline:
+        type: textarea
+        label: Tagline
+        default: "A journal of craft, code & quiet mornings — written slowly, published rarely, set in black and white."
+    copyright:
+        type: text
+        label: Copyright line
+        default: "© 2026 Box. All essays written by hand."

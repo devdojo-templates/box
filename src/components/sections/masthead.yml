@@ -1,0 +1,25 @@
+# The visual editor's contract for sections/masthead.html: each field
+# maps to a prop in the component. Field names are camelCase, matching the
+# props they fill.
+title: Masthead
+description: The front-page opener — red stamp, kicker, oversized condensed headline, deck, and meta line
+fields:
+    kicker:
+        type: text
+        label: Kicker
+        description: The small line above the headline.
+        default: "The Journal — Est. 2023"
+    heading:
+        type: text
+        label: Headline
+        default: "Craft, code & quiet mornings."
+    body:
+        type: textarea
+        label: Deck
+        description: The introduction under the headline.
+        default: "Box is a personal journal about building software slowly and well — essays on the craft, the rituals around it, and the analog objects that keep the work honest."
+    metaText:
+        type: text
+        label: Meta line
+        description: The small line on the right of the deck.
+        default: "Six essays · Zero noise · Updated slowly"

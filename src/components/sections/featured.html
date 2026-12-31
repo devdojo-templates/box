@@ -1,0 +1,60 @@
+<Props
+    label="Featured"
+    items
+/>
+<!--
+    The featured strip — the front page's lead stories. The three newest posts
+    from src/data/collections/posts.json ride a native CSS scroll-snap
+    strip; the next slide peeks from the right edge, so the strip explains
+    itself. The square arrows and the counter in the header rule are wired up
+    in public/js/main.js — without JavaScript the strip still swipes and snaps.
+-->
+<section id="featured" class="border-b border-line">
+
+    <!-- The header rule: label cell, counter cell, and the two square arrows -->
+    <div class="flex items-stretch border-b border-line">
+        <h2 class="flex items-center gap-3 px-6 py-3.5 font-mono text-[11px] font-medium tracking-[0.3em] uppercase sm:px-10">
+            <span class="size-2 shrink-0 bg-accent" aria-hidden="true"></span>
+            {label}
+        </h2>
+        <p data-strip-count class="ml-auto flex items-center border-l border-line px-5 font-mono text-[11px] tracking-[0.2em] text-muted tabular-nums" aria-hidden="true">01 / 03</p>
+        <button type="button" data-strip-prev aria-label="Previous story" class="flex w-12 cursor-pointer items-center justify-center border-l border-line hover:bg-ink hover:text-canvas">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" class="size-4 stroke-current" aria-hidden="true">
+                <path stroke-linecap="square" d="M10 19l-7-7 7-7M3.5 12H21"/>
+            </svg>
+        </button>
+        <button type="button" data-strip-next aria-label="Next story" class="flex w-12 cursor-pointer items-center justify-center border-l border-line hover:bg-ink hover:text-canvas">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" class="size-4 stroke-current" aria-hidden="true">
+                <path stroke-linecap="square" d="M14 5l7 7-7 7M20.5 12H3"/>
+            </svg>
+        </button>
+    </div>
+
+    <!--
+        The strip itself: the three newest posts, snapping one at a time. Each
+        slide is a plate — the photograph, a stamped issue number in the top
+        corner, and the title panel pinned to the bottom rule.
+    -->
+    <div data-strip class="strip flex snap-x snap-mandatory overflow-x-auto" data-reveal>
+        <Foreach items="item">
+            <Break loop.iteration="4" />
+            <a href="{item.href}" class="group relative w-[88%] shrink-0 snap-start border-r border-line last:border-r-0">
+                <div class="overflow-hidden">
+                    <img src="{item.image}" alt="{item.imageAlt}" class="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03] sm:aspect-[16/9]">
+                </div>
+                <p class="absolute top-0 right-0 border-b border-l border-line bg-canvas px-4 py-2 font-display text-lg font-semibold tabular-nums"><span class="text-accent">N°</span>{item.number}</p>
+                <div class="border-t border-line bg-canvas p-5 sm:absolute sm:bottom-0 sm:left-0 sm:max-w-xl sm:border-r sm:p-7">
+                    <p class="font-mono text-[10px] tracking-[0.25em] text-muted uppercase">{item.category} · {item.date}</p>
+                    <h3 class="mt-2.5 font-display text-2xl leading-[1.02] font-semibold text-balance uppercase underline decoration-transparent decoration-2 underline-offset-4 group-hover:decoration-accent sm:text-4xl">{item.title}</h3>
+                    <p class="mt-4 flex items-center gap-2 font-mono text-[10px] font-medium tracking-[0.25em] text-muted uppercase group-hover:text-ink">
+                        Read the essay
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" class="size-3.5 stroke-accent transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">
+                            <path stroke-linecap="square" d="M14 5l7 7-7 7M20.5 12H3"/>
+                        </svg>
+                    </p>
+                </div>
+            </a>
+        </Foreach>
+    </div>
+
+</section>

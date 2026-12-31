@@ -1,0 +1,15 @@
+<!--
+    The full index — served at "/posts". The ledger rows come from
+    src/data/collections/posts.json; add an entry there and a matching
+    page under pages/post/ to publish a new essay.
+-->
+<LayoutsMain title="Posts" description="Every essay in the box — the full index of the journal, newest first.">
+
+    <SectionsPageHeader
+        eyebrow="Index"
+        heading="Every essay in the box"
+        body="Six essays and counting, numbered in the order they were written. Newest at the top — start anywhere." />
+
+    <SectionsPostIndex :items="posts" />
+
+</LayoutsMain>

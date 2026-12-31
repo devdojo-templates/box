@@ -1,0 +1,6 @@
+# The visual editor's contract for sections/post-index.html. The rows
+# are driven entirely by the posts collection — nothing to edit here; change
+# the entries in src/data/collections/posts.json instead.
+title: Post index
+description: The full ledger of essays — ruled rows that invert on hover. Rows come from the posts collection.
+fields: {}

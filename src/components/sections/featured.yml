@@ -1,0 +1,10 @@
+# The visual editor's contract for sections/featured.html. The stories
+# themselves come from src/data/collections/posts.json (the three
+# newest); only the strip's label is a field here.
+title: Featured strip
+description: The lead stories — a scroll-snap strip of the three newest posts with square arrows and a counter
+fields:
+    label:
+        type: text
+        label: Strip label
+        default: "Featured"

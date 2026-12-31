@@ -1,0 +1,34 @@
+<Props
+    eyebrow="404 — Not found"
+    heading="This page was never printed."
+    body="Whatever was meant to sit at this address has been moved, renamed, or cut before press. The rest of the journal is still on the plate."
+    buttonText="Back to the front page"
+    buttonLink="/"
+/>
+<!--
+    The not-found panel — a red stamp, the condensed headline, and one
+    block button back to the front page.
+-->
+<section class="border-b border-line">
+    <div class="px-6 pt-14 pb-14 sm:px-10 sm:pt-20 sm:pb-20">
+
+        <p class="flex items-center gap-3 font-mono text-[11px] font-medium tracking-[0.3em] text-muted uppercase" data-reveal>
+            <span class="size-2 shrink-0 bg-accent" aria-hidden="true"></span>
+            {eyebrow}
+        </p>
+
+        <h1 class="reveal-1 mt-5 max-w-[14ch] font-display text-[clamp(2.75rem,7vw,5.75rem)] leading-[0.95] font-semibold text-balance uppercase" data-reveal>{heading}</h1>
+
+        <p class="reveal-2 mt-6 max-w-[56ch] text-base/7 text-pretty text-muted sm:text-lg/8" data-reveal>{body}</p>
+
+        <div class="reveal-3 mt-10" data-reveal>
+            <a href="{buttonLink}" class="group inline-flex items-center gap-4 bg-ink px-8 py-4 font-mono text-xs font-medium tracking-[0.25em] text-canvas uppercase hover:bg-accent">
+                {buttonText}
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" class="size-4 stroke-current transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">
+                    <path stroke-linecap="square" d="M14 5l7 7-7 7M20.5 12H3"/>
+                </svg>
+            </a>
+        </div>
+
+    </div>
+</section>

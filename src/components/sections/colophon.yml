@@ -1,0 +1,29 @@
+# The visual editor's contract for sections/colophon.html — three
+# specification cells, each a label and a value.
+title: Colophon
+description: Three ruled specification cells — like the back page of a printed journal
+fields:
+    labelOne:
+        type: text
+        label: First label
+        default: "Written from"
+    valueOne:
+        type: text
+        label: First value
+        default: "Portland, Oregon"
+    labelTwo:
+        type: text
+        label: Second label
+        default: "Typeset in"
+    valueTwo:
+        type: text
+        label: Second value
+        default: "Oswald & Archivo"
+    labelThree:
+        type: text
+        label: Third label
+        default: "Say hello"
+    valueThree:
+        type: text
+        label: Third value
+        default: "hello@box.press"
